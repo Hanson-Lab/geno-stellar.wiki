@@ -1,1 +1,1 @@
-Welcome to the geno-smart wiki!
+GENO-SMART, which stands for **GENO**mics, Susceptibility, Clinical Epidemiology and **M**etagenomics of **A**ntibiotic **R**esistance **T**ool, 
