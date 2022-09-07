@@ -1,0 +1,1 @@
+Antibiotics for which MIC values were determined and resistance patterns are described.
