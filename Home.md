@@ -1,1 +1,2 @@
-GENO-SMART, which stands for **GENO**mics, Susceptibility, Clinical Epidemiology and **M**etagenomics of **A**ntibiotic **R**esistance **T**ool, 
+GENO-STELLAR, which stands for **GENO**mics, **S**equencing-based **T**yping, **E**pidemio**L**ogy, **L**inkage, and **A**ntimicrobial **R**esistance tool,
+
