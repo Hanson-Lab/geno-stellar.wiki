@@ -6,7 +6,7 @@ Navigation to different web pages within the **GENO-STELLAR** tool is enabled th
  - Publications
  - About Us
 
-<img src="images/NavigationPaneHighlight.png" alt="Navigation pane highlight" width=896 border="0">
+<img src="images/NavigationPaneHighlight.png" alt="Navigation pane highlight" width=896 border="0" style="display:block;">
 
 In the bottom left hand corner of your web browser, there are additional links that provide supporting information:
  - User Help & Guide - Links to this website 
