@@ -1,0 +1,1 @@
+This page describes the Summary tab of the GENO-STELLAR tool.
