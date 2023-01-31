@@ -2,6 +2,8 @@
   * [Home](https://github.com/Hanson-Lab/geno-stellar/wiki)
   * [Background](https://github.com/Hanson-Lab/geno-smart/wiki/Background)
   * [Application Navigation](https://github.com/Hanson-Lab/geno-stellar/wiki/Application-Navigation)
+	* [Home Page](https://github.com/Hanson-Lab/geno-stellar/wiki/Home-Page)
+	* [Sign In](https://github.com/Hanson-Lab/geno-stellar/wiki/Sign-In)
   	* [Upload Files](https://github.com/Hanson-Lab/geno-smart/wiki/Upload-Files) 
   	* [My Submissions](https://github.com/Hanson-Lab/geno-stellar/wiki/My-Submissions)
   	* [Completed Reports](https://github.com/Hanson-Lab/geno-stellar/wiki/Completed-Reports)
