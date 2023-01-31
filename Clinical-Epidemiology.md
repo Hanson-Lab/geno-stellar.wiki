@@ -1,0 +1,1 @@
+This page describes the clinical epidemiology tab of the GENO-STELLAR tool.
