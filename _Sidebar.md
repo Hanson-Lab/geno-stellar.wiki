@@ -13,3 +13,4 @@
   	* [Publications](https://github.com/Hanson-Lab/geno-stellar/wiki/Publications)
   	* [About Us](https://github.com/Hanson-Lab/geno-stellar/wiki/About-Us)
   * [Instructional Videos](https://github.com/Hanson-Lab/geno-smart/wiki/Instructional-Videos)
+  * [Citation](https://github.com/Hanson-Lab/geno-stellar/wiki/Citation)

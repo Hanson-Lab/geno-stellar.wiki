@@ -9,7 +9,7 @@ GENO-STELLAR utilizes the *Klebsiella pneumoniae* isolates from the [ARLG CRACKL
 <br>
 **Citing GENO-STELLAR**
 
-For guidance on citing GENO-STELLAR please see the [Citation](/Citation) page. 
+For guidance on citing GENO-STELLAR please see the [Citation](https://github.com/Hanson-Lab/geno-stellar/wiki/Citation) page. 
 
 **Contact Us**
 
