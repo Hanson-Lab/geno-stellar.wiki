@@ -1,4 +1,4 @@
-Navigation
+# Navigation
   * [Background](https://github.com/Hanson-Lab/geno-smart/wiki/Background)
   * [Application Navigation](https://github.com/Hanson-Lab/geno-smart/wiki/Navigation)
   	* [Home](https://github.com/Hanson-Lab/geno-smart/wiki/Home)
