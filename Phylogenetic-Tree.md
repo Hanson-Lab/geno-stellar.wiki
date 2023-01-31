@@ -1,0 +1,1 @@
+This page describes the phylogenetic tree tab of the GENO-STELLAR tool. 
