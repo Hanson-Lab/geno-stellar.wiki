@@ -6,22 +6,22 @@ Navigation to different web pages within the **GENO-STELLAR** tool is enabled th
  - Publications
  - About Us
 
-![Navigation Pane](images/NavigationPaneHighlight.png)
+<img src="images/NavigationPaneHighlight.png" alt="Navigation pane highlight" width=896 height=500>
 
 In the bottom left hand corner of your web browser, there are additional links that provide supporting information:
  - User Help & Guide - Links to this website 
  - Contact Us - Opens up an email to our team in your default email application
 
-![User Help & Guide](images/UserHelpContactPaneHighlight.png)
+<img src="images/UserHelpContactPaneHighlight.png" alt="User Help & Guide, Contact pane highlight" width=896 height=500>
 
 In the top right hand corner of your browser, next to your user name, there is a *Need Help?* link that connects you to this website. 
 
-![Need Help Highlight](images/NeedHelpPaneHighlight.png)
+<img src="images/NeedHelpPaneHighlight.png" alt="Need Help pane highlight" width=896 height=500>
 
 The navigation-pane is visible by default, but can be toggled to collapse or expand it by selecting the directional arrow icon <img src="images/ExpandArrowButton.png" height=20> on the screen. This may allow for a better review of the main content depending on the size and resolution of your monitor.
 
 **Expanded**
-![Expanded Navigation Pane](images/HamburgerHighlight.png)
+<img src="images/HamburgerHighlight.png" alt="Expanded navigation pane" width=896 height=500>
 
 **Collapsed**
-![Collapsed Navigation Pane](images/HamburgerCollapsedHighlight.png)
+<img src="mages/HamburgerCollapsedHighlight.png" alt="Collapsed navigation pane" width=896 height=500>
