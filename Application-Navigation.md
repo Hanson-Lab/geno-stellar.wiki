@@ -18,12 +18,10 @@ In the top right hand corner of your browser, next to your user name, there is a
 
 ![Need Help Highlight](images/NeedHelpPaneHighlight.png)
 
-The navigation-pane is visible by default, but can be toggled to collapse or expand it by selecting the directional arrow icon ![Expand Arrow](images/ExpandArrowButton.png=15x15) on the screen. This may allow for a better review of the main content depending on the size and resolution of your monitor.
+The navigation-pane is visible by default, but can be toggled to collapse or expand it by selecting the directional arrow icon <img src="images/ExpandArrowButton.png", height=15, width=15> on the screen. This may allow for a better review of the main content depending on the size and resolution of your monitor.
 
-Expanded
-
+**Expanded**
 ![Expanded Navigation Pane](images/HamburgerHighlight.png)
 
-Collapsed
-
+**Collapsed**
 ![Collapsed Navigation Pane](images/HamburgerCollapsedHighlight.png)
