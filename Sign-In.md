@@ -16,4 +16,4 @@ When the user utilizes their Google account, their Google username is captured b
 
 Once a user signs in, they will be brought back to the Home page of the GENO-STELLAR tool, with two new options in the left-hand Navigation pane - **My Submissions** and **Completed Reports**. 
 
-<img src="images/NavigationPaneAfterLogin.png" alt="New options present in the Navigation pane after a user signs in" width=896 height=500 align="top">Details on signing into the application
+<img src="images/NavigationPaneAfterLogin.png" alt="New options present in the Navigation pane after a user signs in" width=896 height=500 align="top">
