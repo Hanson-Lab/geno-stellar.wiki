@@ -12,4 +12,8 @@ Upon navigating to the **Upload Files** page, the user is given two options of u
 
 &nbsp;
 
-The user can upload files for a sample that has been run through the CRACKLE_II pipeline from the Upload Files option on the left navigation pane. For each sample, the system requires the user to upload two mandatory files (.XML and .FASTA) by browsing from their system files. Files must have the same file name as only paired sample is acceptable by the system.
+The user can upload files for a sample that has been run through the [CRACKLE_2](https://github.com/Hanson-Lab/CRACKLEII_pipeline) pipeline from the [Upload Files](https://github.com/Hanson-Lab/geno-stellar/wiki/Upload-Files) page on the left-hand navigation pane. For each sample, the system requires the user to upload two  files, an .XML and .FASTA file. These are generated, as noted above, by the CRACKLE-2 pipeline. 
+
+Once on the [Upload Files](https://github.com/Hanson-Lab/geno-stellar/wiki/Upload-Files) page, the user must choose either a Single File Upload, or a Batch Upload method. 
+
+Users can select these files by either browsing from their system files using the . Files must have the same file name as only paired sample is acceptable by the system.
