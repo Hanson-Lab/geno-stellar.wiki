@@ -31,7 +31,9 @@ To the right of the phylogenetic tree, a table of the resistance patterns for th
 Finally, a clinical summary of patient outcomes for the neighboring isolates is shown in the final table. Providing information on whether the isolate was isolated from an infection or colonization, the Pitt score (raw score and categorization), DOOR classification, and its Charlson comorbidity score (raw score and categorization). 
 
 <img src="images/Summary_Clinical_summary.png" alt="Summary_Clinical_summary" width=896 height=500 align = "top">
-	
+
+&nbsp;
+
 |Clinical summaries|Descriptions|
 |---|---|
 |**Infection vs. Colonization**|A clinical isolate from an infection was any positive CDC-defined CRE isolated from the blood or a source known to be sterile. Other established methods of distinguishing infection from colonization was according to culture source, i.e., for respiratory cultures guidelines from the American Thoracic Society and the Infectious Diseases Society of America were referenced. Isolates identified as colonization are often found without the presentation of symptoms.|
