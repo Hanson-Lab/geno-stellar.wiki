@@ -1,4 +1,4 @@
-The Clinical Epidemiology panel provides the user with additional information on susceptibility predictions for an expansive antibiotics list and more comprehensive clinical outcomes. The left-hand panel consists of a list of antibiotics that the user can select from to display susceptibility predictions for the neighboring CRACKLE-2 isolates - MIC values are also available. 
+The Clinical Epidemiology panel provides the user with additional information on susceptibility predictions for an expansive list of antibiotics and comprehensive clinical outcomes. The left-hand panel consists of a list of antibiotics that the user can select from to display susceptibility predictions for the neighboring CRACKLE-2 isolates - MIC values are also available. 
 
 <img src="images/Clinical_Epidemiology_left_panel.png" alt="Clinical_Epidemiology_left_panel" width=896 height=500 align = "top">
 
