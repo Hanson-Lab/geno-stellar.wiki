@@ -22,8 +22,11 @@ Additional clinical summaries and demographics for the isolates in the phylogene
 
 Additional options are provided at the top of the page allowing the user to personalize the phylogenetic tree changing the degree of the tree opening, the font size of the variable names, the number of neighboring isolates to view, and the culture source of interest.
 
+&nbsp;
+
 <img src="images/Phylogenetic_tree_additional_features.png" alt="Phylogenetic tree additional features" width=896 height=500 align = "top">
 
 &nbsp;
+
 
 
