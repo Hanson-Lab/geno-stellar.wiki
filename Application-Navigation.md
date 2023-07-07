@@ -1,4 +1,4 @@
-Navigation to different web pages within the **GENO-STELLAR** tool is enabled through a navigation-pane on the left side of your browser window that allows the user to seamlessly move between the following:
+Navigation to different web pages within the **GENO-STELLAR**<sup>TM</sup> tool is enabled through a navigation-pane on the left side of your browser window that allows the user to seamlessly move between the following:
  - Home
  - Upload Files
  - My Submissions (only for a logged in user)
@@ -33,4 +33,5 @@ The navigation-pane is visible by default, but can be toggled to collapse or exp
 
 **Collapsed**
 <img src="images/HamburgerCollapsedHighlight.png" alt="Collapsed navigation pane" width=896 height=500 align="top">
+
 

@@ -1,1 +1,2 @@
-Details the Completed Reports tab of the GENO-STELLAR tool.
+Details the Completed Reports tab of the GENO-STELLAR<sup>TM</sup> tool.
+
