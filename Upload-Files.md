@@ -8,7 +8,7 @@ Upon navigating to the **Upload Files** page, the user is given two options of u
  - Single File Upload
  - Batch Upload
 
-<img src="images/UploadFilesHighlight.png" alt="Upload Files page options for upload highlighted" width=896 height=500 align="top">
+<img src="images/UploadOptionsHighlights.png" alt="Upload Files page options for upload highlighted" width=896 height=500 align="top">
 
 &nbsp;
 
