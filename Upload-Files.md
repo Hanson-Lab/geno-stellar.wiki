@@ -12,7 +12,7 @@ Upon navigating to the **Upload Files** page, the user is given two options of u
 
 &nbsp;
 
-The user can upload files for a sample that has been run through the [CRACKLE_2](https://github.com/Hanson-Lab/CRACKLEII_pipeline) pipeline from the [Upload Files](https://github.com/Hanson-Lab/geno-stellar/wiki/Upload-Files) page on the left-hand navigation pane. For each sample, the system requires the user to upload a FASTA (.fasta/.fasta.gz/.fa/.fa.gz/.fna/.fna.gz.) file, generated, as noted above, by the CRACKLE-2 pipeline. 
+The user can upload files for a sample that has been run through the [CRACKLE_2](https://github.com/Hanson-Lab/CRACKLEII_pipeline) pipeline from the [Upload Files](https://github.com/Hanson-Lab/geno-stellar/wiki/Upload-Files) page on the left-hand navigation pane. For each sample, the system requires the user to upload a FASTA (.fasta/.fasta.gz/.fa/.fa.gz/.fna/.fna.gz.) file, before progression of the CRACKLE-2 pipeline. 
 
 <img src="images/UploadXMLHighlight.png" alt="Upload FASTA file" width=896 height=500 align="top">
 
