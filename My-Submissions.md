@@ -6,7 +6,15 @@ If an isolate does not pass QC/QA, the user is provided details describing the r
 
 &nbsp;
 
-This application also provides the ability to delete isolates from the My Submissions page. 
+<img src="images/show_more_details_description.png" alt="Show more details" width=896 height=500 align="top">
+
+&nbsp;
+
+
+This application also provides the ability to delete isolates from the My Submissions page. The user is given the option to:
+- Delete Final Analysis Report
+- Delete Your Uploaded Sequencing File
+- Delete Both Report and Sequencing File
 
 <img src="images/delete.png" alt="delete" width=896 height=500 align="top">
 
