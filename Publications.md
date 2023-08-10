@@ -7,7 +7,7 @@ GENO-STELLAR<sup>TM</sup> has been presented at multiple conferences:
 
 - Poster presentation at the American Society For Microbiology conference (2023).
 
-<img src="images/AyeleH_GENO_STELLAR_ASM_Summer_2023.png" alt="AyeleH_GENO_STELLAR_ASM_Summer_2023" width=500 height=500 align="top">
+<img src="images/AyeleH_GENO_STELLAR_ASM_Summer_2023.png" alt="AyeleH_GENO_STELLAR_ASM_Summer_2023" width=500 height=500 align="center">
 
 &nbsp;
 
