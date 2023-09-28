@@ -20,6 +20,12 @@ The user can upload files for a sample that has been run through the [CRACKLE_2]
 
 &nbsp;
 
+For multiple file uploads, the application will implement a queue with estimated processing times. 
+
+<img src="images/Queue_upload.png" alt="Queue_upload" width=896 height=500 align="top">
+
+&nbsp;
+
 
 
 
